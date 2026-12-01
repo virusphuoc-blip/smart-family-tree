@@ -76,6 +76,8 @@ export default function App() {
       </main>
       <footer className="shrink-0 border-t border-stone-200 bg-white px-3 pt-1 pb-[calc(0.25rem+env(safe-area-inset-bottom))] text-center text-[11px] text-stone-500" data-testid="copyright">
         © 2026 VH Phước. Mọi nội dung thuộc về VH Phước.
+        <br />
+        Liên hệ: <a href="mailto:lienhe@vhphuoc.io.vn" className="underline">lienhe@vhphuoc.io.vn</a>
       </footer>
     </div>
   )
